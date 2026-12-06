@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
 <title id="title">Nekaiversy monogram</title>
-<desc id="desc">A geometric N with two light pillars and a mint diagonal. Transparent background.</desc>
-<path fill="#EEF3ED" d="M128 128H192V384H144L128 368Z"/>
-  <path fill="#EEF3ED" d="M320 128H368L384 144V384H320Z"/>
-  <path fill="#91DFC0" d="M176 128H240L336 384H272Z"/>
+<desc id="desc">A geometric N with two warm ivory pillars and a muted rust diagonal. Transparent background.</desc>
+<path fill="#E5E0D8" d="M128 128H192V384H144L128 368Z"/>
+  <path fill="#E5E0D8" d="M320 128H368L384 144V384H320Z"/>
+  <path fill="#B07764" d="M176 128H240L336 384H272Z"/>
 </svg>

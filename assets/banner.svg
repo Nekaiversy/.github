@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
 <title id="title">Nekaiversy — home of Abjection</title>
 <desc id="desc">Nekaiversy. Home of Abjection. Medicine, physiology, survival. Minecraft and Fabric.</desc>
-<rect width="1600" height="480" fill="#111918"/>
-<path d="M1120 0H1600V480H1300L1060 240Z" fill="#172320"/>
-<path d="M1170 0L970 240L1170 480M1460 0L1260 240L1460 480" fill="none" stroke="#2A3D35" stroke-width="1"/>
-<path d="M110 86H143" stroke="#91DFC0" stroke-width="4"/>
+<rect width="1600" height="480" fill="#181716"/>
+<path d="M1120 0H1600V480H1300L1060 240Z" fill="#22201E"/>
+<path d="M1170 0L970 240L1170 480M1460 0L1260 240L1460 480" fill="none" stroke="#3A3531" stroke-width="1"/>
+<path d="M110 86H143" stroke="#B07764" stroke-width="4"/>
 <g font-family="'Segoe UI', Inter, Arial, sans-serif">
-  <text x="162" y="94" fill="#91DFC0" font-size="22" font-weight="600" letter-spacing="3">MINECRAFT / FABRIC</text>
-  <text x="104" y="214" fill="#EEF3ED" font-size="104" font-weight="700" letter-spacing="-3">Nekaiversy</text>
-  <text x="110" y="280" fill="#EEF3ED" font-size="33" font-weight="400">Home of Abjection.</text>
-  <text x="110" y="386" fill="#A6B9AE" font-size="24" font-weight="400" letter-spacing=".4">Medicine. Physiology. Survival.</text>
+  <text x="162" y="94" fill="#B07764" font-size="22" font-weight="600" letter-spacing="3">MINECRAFT / FABRIC</text>
+  <text x="104" y="214" fill="#E5E0D8" font-size="104" font-weight="700" letter-spacing="-3">Nekaiversy</text>
+  <text x="110" y="280" fill="#E5E0D8" font-size="33" font-weight="400">Home of Abjection.</text>
+  <text x="110" y="386" fill="#AEA298" font-size="24" font-weight="400" letter-spacing=".4">Medicine. Physiology. Survival.</text>
 </g>
-<g transform="translate(1072 -16) scale(1)"><path fill="#EEF3ED" d="M128 128H192V384H144L128 368Z"/>
-  <path fill="#EEF3ED" d="M320 128H368L384 144V384H320Z"/>
-  <path fill="#91DFC0" d="M176 128H240L336 384H272Z"/></g>
-<path d="M110 430H1490" stroke="#2A3D35" stroke-width="1"/>
-<path d="M110 430H190" stroke="#91DFC0" stroke-width="2"/>
+<g transform="translate(1072 -16) scale(1)"><path fill="#E5E0D8" d="M128 128H192V384H144L128 368Z"/>
+  <path fill="#E5E0D8" d="M320 128H368L384 144V384H320Z"/>
+  <path fill="#B07764" d="M176 128H240L336 384H272Z"/></g>
+<path d="M110 430H1490" stroke="#3A3531" stroke-width="1"/>
+<path d="M110 430H190" stroke="#B07764" stroke-width="2"/>
 </svg>

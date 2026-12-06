@@ -1,4 +1,4 @@
-![Nekaiversy — home of Abjection](https://raw.githubusercontent.com/Nekaiversy/.github/main/assets/banner.svg)
+![Nekaiversy — home of Abjection](https://raw.githubusercontent.com/Nekaiversy/.github/main/assets/banner.svg?v=oxide-1)
 
 ## A deeper kind of survival
 

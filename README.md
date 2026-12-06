@@ -10,7 +10,7 @@ Source files for the public `Nekaiversy/.github` repository. GitHub displays `pr
 - `assets/banner.svg` — 1600 × 480 profile banner.
 - `assets/banner.png` — PNG preview of the banner.
 
-The original mark uses light pillars and a mint diagonal. The palette is graphite `#111918`, raised graphite `#172320`, warm light `#EEF3ED`, muted green `#A6B9AE`, and mint `#91DFC0`.
+The original mark uses warm ivory pillars and a muted rust diagonal. The palette is graphite `#181716`, raised graphite `#22201E`, border `#3A3531`, warm light `#E5E0D8`, muted taupe `#AEA298`, and rust accent `#B07764`.
 
 The SVG banner uses Segoe UI with Inter, Arial, and generic sans-serif fallbacks. Font files are not embedded or redistributed. PNG exports are rendered from the SVG sources.
 
