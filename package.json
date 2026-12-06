@@ -1,0 +1,11 @@
+{
+  "name": "nekaiversy-org-profile",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "assets": "node scripts/generate-assets.cjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5"
+  }
+}

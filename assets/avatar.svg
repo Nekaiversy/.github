@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">Nekaiversy</title>
+<desc id="desc">A geometric light and mint N on deep graphite, designed for a small circular avatar.</desc>
+<rect width="512" height="512" fill="#111918"/>
+<path d="M64 96V64H96M416 64H448V96M448 416V448H416M96 448H64V416" fill="none" stroke="#2A3D35" stroke-width="2"/>
+<path fill="#EEF3ED" d="M128 128H192V384H144L128 368Z"/>
+  <path fill="#EEF3ED" d="M320 128H368L384 144V384H320Z"/>
+  <path fill="#91DFC0" d="M176 128H240L336 384H272Z"/>
+</svg>
