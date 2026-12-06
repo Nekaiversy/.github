@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
-<title id="title">Nekaiversy — home of Abjection</title>
-<desc id="desc">Nekaiversy. Home of Abjection. Medicine, physiology, survival. Minecraft and Fabric.</desc>
+<title id="title">Nekaiversy — Abjection and AsyncFabric</title>
+<desc id="desc">Nekaiversy. Abjection and AsyncFabric. Minecraft mods and platform experiments.</desc>
 <rect width="1600" height="480" fill="#181716"/>
 <path d="M1120 0H1600V480H1300L1060 240Z" fill="#22201E"/>
 <path d="M1170 0L970 240L1170 480M1460 0L1260 240L1460 480" fill="none" stroke="#3A3531" stroke-width="1"/>
@@ -8,8 +8,8 @@
 <g font-family="'Segoe UI', Inter, Arial, sans-serif">
   <text x="162" y="94" fill="#B07764" font-size="22" font-weight="600" letter-spacing="3">MINECRAFT / FABRIC</text>
   <text x="104" y="214" fill="#E5E0D8" font-size="104" font-weight="700" letter-spacing="-3">Nekaiversy</text>
-  <text x="110" y="280" fill="#E5E0D8" font-size="33" font-weight="400">Home of Abjection.</text>
-  <text x="110" y="386" fill="#AEA298" font-size="24" font-weight="400" letter-spacing=".4">Medicine. Physiology. Survival.</text>
+  <text x="110" y="280" fill="#E5E0D8" font-size="33" font-weight="400">Abjection + AsyncFabric.</text>
+  <text x="110" y="386" fill="#AEA298" font-size="24" font-weight="400" letter-spacing=".4">Minecraft mods. Platform experiments.</text>
 </g>
 <g transform="translate(1072 -16) scale(1)"><path fill="#E5E0D8" d="M128 128H192V384H144L128 368Z"/>
   <path fill="#E5E0D8" d="M320 128H368L384 144V384H320Z"/>
